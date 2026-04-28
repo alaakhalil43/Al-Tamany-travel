@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>التمني - خدمات السفر والسياحة</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='main.css'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="index.html" class="logo" style="text-decoration: none; color: inherit;">
+                    <img src="images/logo.jpg" alt="التمني" class="logo-img">
+                    <span class="logo-text">التمني</span>
+                </a>
+
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link">الرئيسية</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="#" class="nav-link visa-modal-trigger">التأشيرات <i
+                                class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu dropdown-menu--visa-countries">
+                            <li><a href="#" class="visa-modal-trigger" data-visa-country="السعودية">السعودية</a></li>
+                            <li><a href="#" class="visa-modal-trigger" data-visa-country="الإمارات">الإمارات</a></li>
+                            <li><a href="#" class="visa-modal-trigger" data-visa-country="العراق">العراق</a></li>
+                            <li><a href="#" class="visa-modal-trigger" data-visa-country="قطر">قطر</a></li>
+                            <li><a href="#" class="visa-modal-trigger" data-visa-country="البحرين">البحرين</a></li>
+                            <li><a href="#" class="visa-modal-trigger" data-visa-country="عمان">عمان</a></li>
+                            <li><a href="#" class="visa-modal-trigger" data-visa-country="تركيا">تركيا</a></li>
+                            <li><a href="#" class="visa-modal-trigger" data-visa-country="الكويت">الكويت</a></li>
+                            <li><a href="#" class="visa-modal-trigger" data-visa-country="تايلاند">تايلاند</a></li>
+                            <li><a href="#" class="visa-modal-trigger" data-visa-country="أوزبكستان">أوزبكستان</a></li>
+                            <li><a href="#" class="visa-modal-trigger" data-visa-country="جورجيا">جورجيا</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="flight-booking.html" class="nav-link">حجز طيران</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#hotels" class="nav-link">فنادق</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="travel-permit.html" class="nav-link">إذن السفر</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="limousine.html" class="nav-link">خدمات لاموزين</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link">اتصل بنا</a>
+                    </li>
+                </ul>
+
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <img src="images/background/background_1.jpg" alt="خلفية" class="hero-bg-img">
+        </div>
+        <div class="hero-content">
+            <div class="hero-container">
+                <h1 class="hero-title">التمني</h1>
+                <h2 class="hero-subtitle">شباك واحد لجميع إجراءات السفر والسياحة والخدمات الحكومية</h2>
+                <p class="hero-description">أختر الخدمة</p>
+
+                <div class="service-buttons">
+                    <button type="button" class="service-btn tertiary visa-modal-trigger">
+                        <i class="fas fa-passport"></i>
+                        التأشيرات
+                    </button>
+                    <button class="service-btn secondary">
+                        <i class="fas fa-hotel"></i>
+                        حجز فنادق
+                    </button>
+                    <button class="service-btn primary">
+                        <i class="fas fa-plane"></i>
+                        حجز طيران
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flight Search & Features Section -->
+    <section class="flight-search-features">
+        <div class="container">
+            <!-- Flight Search -->
+            <div class="search-card">
+                <h3>هل تبحث عن رحلة طيران بسعر مناسب في أي مكان في العالم؟</h3>
+                <p>إن استخدام موقعنا سهل، ويقوم المسافرون باستخدامه كأداة لحجز رحلات السفر، ولمقارنة الأسعار عبر أكثر من
+                    1200 شركة طيران.</p>
+
+                <form class="search-form" id="home-flight-search-form" novalidate>
+                    <div class="form-group">
+                        <label for="hf-from">من</label>
+                        <input type="text" id="hf-from" name="from" required placeholder="المدينة أو المطار">
+                    </div>
+                    <div class="form-group">
+                        <label for="hf-to">إلى</label>
+                        <input type="text" id="hf-to" name="to" required placeholder="المدينة أو المطار">
+                    </div>
+                    <div class="form-group">
+                        <label for="hf-depart">تاريخ المغادرة</label>
+                        <input type="date" id="hf-depart" name="depart" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="hf-return">تاريخ العودة</label>
+                        <input type="date" id="hf-return" name="return">
+                    </div>
+                    <div class="form-group">
+                        <label for="hf-passengers">عدد المسافرين</label>
+                        <select id="hf-passengers" name="passengers">
+                            <option value="1">1 مسافر</option>
+                            <option value="2">2 مسافرين</option>
+                            <option value="3">3 مسافرين</option>
+                            <option value="4">4 مسافرين</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="search-btn">
+                        <i class="fas fa-search"></i>
+                        ابحث عن الرحلات
+                    </button>
+                </form>
+            </div>
+
+            <!-- Features -->
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <h3>أفضل الأسعار</h3>
+                    <p>نحن دائمًا نوفر لك أفضل الأسعار مع التزامنا بتقديم أفضل خدمة</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>متخصصين لمساعدتك</h3>
+                    <p>لدينا متخصصين مدربين جيدًا قادرين على أداء خدمات تنظيم وحجوزات وتوفير كل السبل لراحتك</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>سرية معلوماتك</h3>
+                    <p>مستناداتك وبيناتك الشخصية في أمان</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>اطلب خدماتنا الآن</h3>
+                    <p>نحن جاهزون لمساعدتك في كل خطوة من رحلتك لضمان حصولك على أقصى متعة وأفضل خدمة</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visa Services Section -->
+    <section class="visa-services" id="visas">
+        <div class="container">
+            <h2 class="section-title">خدمات التأشيرات السياحية</h2>
+
+            <div class="visa-grid">
+                <div class="visa-card">
+                    <div class="visa-image">
+                        <img src="images/saudi_Arabia/1.jpg" alt="السعودية">
+                    </div>
+                    <div class="visa-content">
+                        <h3>تأشيرات السعودية</h3>
+                        <p>حج وعمرة وتأشيرات سياحية للسعودية</p>
+                        <button class="visa-btn">احجز الآن</button>
+                    </div>
+                </div>
+
+                <div class="visa-card">
+                    <div class="visa-image">
+                        <img src="images/emarites/1.jpeg" alt="الإمارات">
+                    </div>
+                    <div class="visa-content">
+                        <h3>تأشيرات الإمارات</h3>
+                        <p>تأشيرات سياحية وعمل للإمارات العربية المتحدة</p>
+                        <button class="visa-btn">احجز الآن</button>
+                    </div>
+                </div>
+
+                <div class="visa-card">
+                    <div class="visa-image">
+                        <img src="images/iraaq/1.jpg" alt="العراق">
+                    </div>
+                    <div class="visa-content">
+                        <h3>تأشيرات العراق</h3>
+                        <p>تأشيرات سياحية وزيارات عائلية للعراق</p>
+                        <button class="visa-btn">احجز الآن</button>
+                    </div>
+                </div>
+
+                <div class="visa-card">
+                    <div class="visa-image">
+                        <img src="images/background/background_2.webp" alt="شنغن">
+                    </div>
+                    <div class="visa-content">
+                        <h3>تأشيرات شنغن</h3>
+                        <p>تأشيرات شنغن لزيارة دول أوروبا</p>
+                        <button class="visa-btn">احجز الآن</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Government Services Section -->
+    <section class="government-services">
+        <div class="container">
+            <h2 class="section-title">الخدمات الحكومية</h2>
+
+            <div class="gov-grid">
+                <div class="gov-card">
+                    <div class="gov-icon">
+                        <i class="fas fa-passport"></i>
+                    </div>
+                    <h3>الجوازات</h3>
+                    <p>تجديد واستخراج جوازات السفر</p>
+                    <button class="gov-btn">احجز الآن</button>
+                </div>
+
+                <div class="gov-card">
+                    <div class="gov-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>الخارجية المصرية</h3>
+                    <p>خدمات وزارة الخارجية المصرية</p>
+                    <button class="gov-btn">احجز الآن</button>
+                </div>
+
+                <div class="gov-card">
+                    <div class="gov-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>المستخرجات الرسمية</h3>
+                    <p>استخراج المستندات الرسمية</p>
+                    <button class="gov-btn">احجز الآن</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hotels Section -->
+    <section class="hotels-section">
+        <div class="container">
+            <h2 class="section-title">فنادق مميزة</h2>
+
+            <div class="hotels-grid">
+                <div class="hotel-card">
+                    <div class="hotel-image">
+                        <img src="images/hotels/1.webp" alt="فندق">
+                    </div>
+                    <div class="hotel-info">
+                        <h3>فندق فاخر</h3>
+                        <p class="hotel-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            دبي، الإمارات
+                        </p>
+                        <div class="hotel-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>5.0</span>
+                        </div>
+                        <div class="hotel-price">
+                            <span class="price">$200</span>
+                            <span class="per-night">/ليلة</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hotel-card">
+                    <div class="hotel-image">
+                        <img src="images/hotels/2.jpg" alt="فندق">
+                    </div>
+                    <div class="hotel-info">
+                        <h3>منتجع سياحي</h3>
+                        <p class="hotel-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            الرياض، السعودية
+                        </p>
+                        <div class="hotel-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>4.5</span>
+                        </div>
+                        <div class="hotel-price">
+                            <span class="price">$150</span>
+                            <span class="per-night">/ليلة</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hotel-card">
+                    <div class="hotel-image">
+                        <img src="images/hotels/3.jpg" alt="فندق">
+                    </div>
+                    <div class="hotel-info">
+                        <h3>فندق بيزنس</h3>
+                        <p class="hotel-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            الدوحة، قطر
+                        </p>
+                        <div class="hotel-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>4.0</span>
+                        </div>
+                        <div class="hotel-price">
+                            <span class="price">$120</span>
+                            <span class="per-night">/ليلة</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hotel-card">
+                    <div class="hotel-image">
+                        <img src="images/hotels/4.jpg" alt="فندق">
+                    </div>
+                    <div class="hotel-info">
+                        <h3>منتجع شاطئي</h3>
+                        <p class="hotel-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            شرم الشيخ، مصر
+                        </p>
+                        <div class="hotel-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>5.0</span>
+                        </div>
+                        <div class="hotel-price">
+                            <span class="price">$180</span>
+                            <span class="per-night">/ليلة</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hotel-card">
+                    <div class="hotel-image">
+                        <img src="images/hotels/5.jpg" alt="فندق">
+                    </div>
+                    <div class="hotel-info">
+                        <h3>فندق تاريخي</h3>
+                        <p class="hotel-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            الأقصر، مصر
+                        </p>
+                        <div class="hotel-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>4.5</span>
+                        </div>
+                        <div class="hotel-price">
+                            <span class="price">$90</span>
+                            <span class="per-night">/ليلة</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hotel-card">
+                    <div class="hotel-image">
+                        <img src="images/hotels/6.avif" alt="فندق">
+                    </div>
+                    <div class="hotel-info">
+                        <h3>فندق عصري</h3>
+                        <p class="hotel-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            القاهرة، مصر
+                        </p>
+                        <div class="hotel-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>4.2</span>
+                        </div>
+                        <div class="hotel-price">
+                            <span class="price">$75</span>
+                            <span class="per-night">/ليلة</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Payment Methods Section -->
+    <section class="payment-methods">
+        <div class="container">
+            <h2 class="section-title">طرق الدفع المتاحة</h2>
+
+            <div class="payment-grid">
+                <div class="payment-card">
+                    <img src="images/paymentways/fawry.webp" alt="فوري">
+                    <h3>فوري</h3>
+                </div>
+
+                <div class="payment-card">
+                    <img src="images/paymentways/instapay.webp" alt="إنستاباي">
+                    <h3>إنستاباي</h3>
+                </div>
+
+                <div class="payment-card">
+                    <img src="images/paymentways/bank_ahly.jpeg" alt="البنك الأهلي">
+                    <h3>البنك الأهلي</h3>
+                </div>
+
+                <div class="payment-card">
+                    <img src="images/paymentways/bank_masr.png" alt="بنك مصر">
+                    <h3>بنك مصر</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <span class="footer-logo-text">التمني</span>
+                    </div>
+                    <p>شباك واحد لجميع إجراءات السفر والسياحة والخدمات الحكومية</p>
+
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/share/1NbxNKMTsF/?mibextid=wwXIfr"
+                            class="social-icon facebook" target="_blank" rel="noopener noreferrer"
+                            aria-label="صفحتنا على فيسبوك"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.tiktok.com/@eltamany1?_r=1&_t=ZS-95GNVDN5eR2" class="social-icon tiktok"
+                            target="_blank" rel="noopener noreferrer" aria-label="حسابنا على تيك توك"><i
+                                class="fab fa-tiktok"></i></a>
+                        <a href="mailto:tmnyllsyaht@gmail.com" class="social-icon email"
+                            aria-label="راسلنا على البريد"><i class="fas fa-envelope"></i></a>
+                        <a href="https://wa.me/201515144353" class="social-icon whatsapp" target="_blank"
+                            rel="noopener noreferrer" aria-label="تواصل معنا على واتساب"><i
+                                class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>الخدمات</h3>
+                    <ul>
+                        <li><a href="#visas">التأشيرات</a></li>
+                        <li><a href="flight-booking.html">حجز الطيران</a></li>
+                        <li><a href="#hotels">الفنادق</a></li>
+                        <li><a href="#passport">الجوازات</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>روابط مفيدة</h3>
+                    <ul>
+                        <li><a href="#about">من نحن</a></li>
+                        <li><a href="contact.html">اتصل بنا</a></li>
+                        <li><a href="#privacy">سياسة الخصوصية</a></li>
+                        <li><a href="#terms">شروط الاستخدام</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>معلومات الاتصال</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> <a href="tel:0504681237">0504681237</a> — <a
+                                href="tel:+201515144353">01515144353</a> — <a href="tel:+201225348983">01225348983</a>
+                        </p>
+                        <p><i class="fas fa-envelope"></i> <a
+                                href="mailto:tmnyllsyaht@gmail.com">tmnyllsyaht@gmail.com</a></p>
+                        <p><i class="fas fa-map-marker-alt"></i> الدقهليه - السنبلاوين - بجوار مكتب الصحة بالسوعة</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 التمني. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="visa-request-modal" class="visa-modal" aria-hidden="true" role="dialog" aria-labelledby="visa-modal-title">
+        <div class="visa-modal-backdrop" data-close-visa-modal></div>
+        <div class="visa-modal-panel">
+            <button type="button" class="visa-modal-close" data-close-visa-modal aria-label="إغلاق">&times;</button>
+            <h2 id="visa-modal-title" class="visa-modal-title">طلب تأشيرة</h2>
+            <p class="visa-modal-hint">يرجى تعبئة البيانات التالية، ثم الضغط على «تأكيد الطلب» لإرسالها عبر واتساب.</p>
+            <form id="visa-request-form" class="visa-modal-form" novalidate>
+                <div class="visa-form-group">
+                    <label for="visa-name">الاسم</label>
+                    <input type="text" id="visa-name" name="name" required autocomplete="name"
+                        placeholder="الاسم الكامل">
+                </div>
+                <div class="visa-form-group">
+                    <label for="visa-governorate">المحافظة</label>
+                    <input type="text" id="visa-governorate" name="governorate" required placeholder="مثال: الدقهلية">
+                </div>
+                <div class="visa-form-group">
+                    <label for="visa-phone">رقم التليفون</label>
+                    <input type="tel" id="visa-phone" name="phone" required autocomplete="tel" placeholder="01xxxxxxxxx"
+                        dir="ltr">
+                </div>
+                <div class="visa-form-group">
+                    <label for="visa-country">البلد المطلوبة التأشيرة</label>
+                    <select id="visa-country" name="country" required>
+                        <option value="" disabled selected>اختر الدولة</option>
+                        <option value="السعودية">السعودية</option>
+                        <option value="الإمارات">الإمارات</option>
+                        <option value="العراق">العراق</option>
+                        <option value="قطر">قطر</option>
+                        <option value="البحرين">البحرين</option>
+                        <option value="عمان">عمان</option>
+                        <option value="تركيا">تركيا</option>
+                        <option value="الكويت">الكويت</option>
+                        <option value="تايلاند">تايلاند</option>
+                        <option value="أوزبكستان">أوزبكستان</option>
+                        <option value="جورجيا">جورجيا</option>
+                    </select>
+                </div>
+                <button type="submit" class="visa-modal-submit">تأكيد الطلب</button>
+            </form>
+        </div>
+    </div>
+
+    <a href="https://wa.me/201515144353" class="whatsapp-float" target="_blank" rel="noopener noreferrer"
+        aria-label="تواصل معنا على واتساب 01515144353">
+        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+    </a>
+
+    <script src='main.js'></script>
+    <script src="visa-modal.js"></script>
+</body>
+
+</html>
